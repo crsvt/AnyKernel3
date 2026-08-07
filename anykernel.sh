@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=Kernel by CRSVT
+kernel.string=Kernel by CRSVT - Redmi 7 / Redmi Y3
 do.devicecheck=1
 do.modules=0
 do.systemless=1
@@ -12,10 +12,6 @@ do.cleanup=1
 do.cleanuponabort=0
 device.name1=onc
 device.name2=onclite
-device.name3=Onc
-device.name4=Onclite
-device.name5=Redmi 7
-device.name6=Redmi Y3
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
